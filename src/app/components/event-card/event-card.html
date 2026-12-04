@@ -1,0 +1,28 @@
+<article class="event-card">
+
+  <div class="event-image">
+    <img [src]="event.image" [alt]="event.title">
+
+    <span class="category">
+      {{ event.category }}
+    </span>
+  </div>
+
+  <div class="event-content">
+
+    <span class="event-date">
+      {{ event.date }}
+    </span>
+
+    <h3>{{ event.title }}</h3>
+
+    <p>{{ event.description }}</p>
+
+    <div class="event-footer">
+      <span>📍 {{ event.location }}</span>
+      <button type="button">View Details →</button>
+    </div>
+
+  </div>
+
+</article>

@@ -1,0 +1,54 @@
+<app-navbar></app-navbar>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+
+      <span class="badge">DISCOVER WHAT'S HAPPENING</span>
+
+      <h1>
+        Discover Events.<br>
+        <span>Connect with People.</span>
+      </h1>
+
+      <p>
+        Find amazing tech events, conferences, workshops
+        and meetups. Connect with passionate people and
+        discover new opportunities.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#events" class="primary-btn">
+          Explore Events →
+        </a>
+
+        <a href="#categories" class="secondary-btn">
+          Browse Categories
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="events-section" id="events">
+
+    <div class="section-heading">
+      <div>
+        <span class="section-label">WHAT'S HAPPENING</span>
+        <h2>Upcoming Events</h2>
+        <p>Discover events that inspire and connect you.</p>
+      </div>
+    </div>
+
+<div class="events-grid">
+
+  @for (event of events; track event.id) {
+    <app-event-card [event]="event" />
+  }
+
+</div>
+
+  </section>
+
+</main>
