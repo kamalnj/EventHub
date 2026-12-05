@@ -31,4 +31,7 @@ describe('EventService', () => {
 
     expect(event).toBeUndefined();
   });
+  it('should fail intentionally for CI demonstration', () => {
+  expect(true).toBe(false);
+});
 });
