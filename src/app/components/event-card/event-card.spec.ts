@@ -1,3 +1,4 @@
+
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { EventCard } from './event-card';
 
@@ -7,12 +8,23 @@ describe('EventCard', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [EventCard],
+      imports: [EventCard]
     }).compileComponents();
 
     fixture = TestBed.createComponent(EventCard);
     component = fixture.componentInstance;
-    await fixture.whenStable();
+
+    fixture.componentRef.setInput('event', {
+      id: 1,
+      title: 'Angular Developer Conference',
+      description: 'Discover Angular features.',
+      category: 'Conference',
+      date: '2027-01-15',
+      location: 'Paris, France',
+      image: 'https://example.com/event.jpg'
+    });
+
+    fixture.detectChanges();
   });
 
   it('should create', () => {
