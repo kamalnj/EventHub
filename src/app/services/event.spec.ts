@@ -31,4 +31,5 @@ describe('EventService', () => {
 
     expect(event).toBeUndefined();
   });
+
 });
